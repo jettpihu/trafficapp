@@ -1,0 +1,6 @@
+{
+  "name": "RoutePulse",
+  "description": "Real-time traffic prediction and multi-objective route optimization powered by spatiotemporal machine learning and live Google Maps routing.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
